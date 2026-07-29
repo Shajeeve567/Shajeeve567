@@ -1,11 +1,11 @@
-## Hi there 👋
+[No fancy gifs]
 
-My name is Shajeeve B.
+My name is SHAJEEVE BALAKRISHNAN.
 
-Aspiring CS student without huge imagination
-I visualize and daydream about the final product before I even start coding...
+Details you should know about me:
+  → CS student 
+  → Loves system design and how software is architected
+  → AI engineer in making.
 
-So I try to build cool apps and nice-to-have solutions
-That's what I believe makes coding fun.
-
-Currently building -> Contexthub
+Currently building -> *Bother-not-me* (pinned down)
+Currently reading -> *Hands on Machine Learning* | *Designing data-intensive applications*
