@@ -1,0 +1,41 @@
+name: Pixel Studio
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"      # every 3 hours (minute 17 avoids the busy top of the hour)
+  workflow_dispatch:            # adds a "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
+
+permissions:
+  contents: write               # lets the job commit the regenerated SVGs
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow (for the pixel avatar)
+        run: pip install pillow
+
+      - name: Draw the room and cards
+        env:
+          # PIXEL_TOKEN (optional) is a personal token so private contributions count too.
+          # Without it, the built-in token still works for public data.
+          GH_TOKEN: ${{ secrets.PIXEL_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "pixel-studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git diff --cached --quiet || git commit -m "chore: redraw pixel studio"
+          git push
