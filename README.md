@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://shajeeve567.github.io/">Website</a> ·
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">LinkedIn</a> ·
+  <a href="https://linkedin.com/in/shajeeve-balakrishnan/">LinkedIn</a> ·
   <a href="mailto:Shajeeve567@gmail.com">Email</a>
 </p>
 
