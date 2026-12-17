@@ -305,6 +305,7 @@
 <rect x="453" y="61" width="10" height="10" fill="#21262d"/>
 <rect x="453" y="74" width="10" height="10" fill="#21262d"/>
 <rect x="453" y="87" width="10" height="10" fill="#21262d"/>
+<rect x="453" y="100" width="10" height="10" fill="#21262d"/>
 </g>
 </g>
 <text x="506" y="56" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" fill="#6e7681" letter-spacing="1.5">CURRENT STREAK</text>
