@@ -16,8 +16,8 @@
 <p align="center"><img src="assets/h-projects.svg" width="100%" alt="Projects"/></p>
 <!-- projects:start -->
 <p align="center">
-<a href="https://github.com/Shajeeve567/Fedin-ai-news-aggregator"><img src="assets/project-0.svg" width="49%" alt="Fedin-ai-news-aggregator"/></a> 
-<a href="https://github.com/Shajeeve567/BotherMeNot"><img src="assets/project-1.svg" width="49%" alt="BotherMeNot"/></a><br/>
+<a href="https://github.com/Shajeeve567/BotherMeNot"><img src="assets/project-0.svg" width="49%" alt="BotherMeNot"/></a> 
+<a href="https://github.com/Shajeeve567/Fedin-ai-news-aggregator"><img src="assets/project-1.svg" width="49%" alt="Fedin-ai-news-aggregator"/></a><br/>
 <a href="https://github.com/Shajeeve567/ContextHub"><img src="assets/project-2.svg" width="49%" alt="ContextHub"/></a> 
 <a href="https://github.com/Shajeeve567/Custodian-Client-Life-Cycle-Management-Platform"><img src="assets/project-3.svg" width="49%" alt="Custodian-Client-Life-Cycle-Management-Platform"/></a><br/>
 </p>
